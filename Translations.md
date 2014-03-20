@@ -1,4 +1,4 @@
-Please help me translate the description of the game as found on the Firefox Marketplace.
+Please help me translate the description of the game:
 
 ## english
 
