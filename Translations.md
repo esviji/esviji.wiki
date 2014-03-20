@@ -1,6 +1,6 @@
-Please help me translate the description of the game as found on the Firefox Marketplace:
+Please help me translate the description of the game as found on the Firefox Marketplace.
 
-# english
+## english
 
 A free puzzle game in which you have to destroy balls to gain points and progress through as much levels as you can!
 
@@ -15,3 +15,7 @@ This game came out of my mind 20 years ago thanks to the great platform that wer
 I never found a satisfying name for this game, so I now took "esviji", a word game on "SVG".
 
 esviji is open source, under MIT licence, feel free to [fork it on Github](https://github.com/nhoizey/esviji), make pull requests and open issues for bugs and improvement ideas.
+
+## português brasileiro
+
+## …
