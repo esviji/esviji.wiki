@@ -1,3 +1,3 @@
 Welcome to the esviji wiki!
 
-Help would be welcome for Translations
+Help would be welcome for [translations](Translations) of the game description.
