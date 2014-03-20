@@ -18,4 +18,6 @@ esviji is open source, under MIT licence, feel free to [fork it on Github](https
 
 ## português brasileiro
 
+## spanish
+
 ## …
