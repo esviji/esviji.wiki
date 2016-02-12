@@ -1,0 +1,12 @@
+- [ ] prepare the release
+- [ ] announce the release
+ - [ ] in the blog
+ - [ ] on Twitter account
+ - [ ] on Facebook page
+- [ ] buzz
+ - [ ] ping responsive people on Twitter with "wow" URL
+ - [ ] ping Firefox (OS) people on Twitter and Facebook
+ - [ ] ping HTML games people on Twitter and Facebook
+ - [ ] Hacker News?
+ - [ ] ProductHunt?
+ - [ ] Facebook campaign?
